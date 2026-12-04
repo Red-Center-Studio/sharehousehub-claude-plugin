@@ -1,6 +1,6 @@
 {
   "name": "sharehousehub",
-  "version": "3.1.0",
+  "version": "3.1.1",
   "description": "SharehouseHub for Claude. Free with no sign-in: find sharehouse rooms in Australia, check an ad for scam signals, official tenancy rules with sources, inspection checklists and cost splits. With a SharehouseHub Pro membership: saved searches, messaging, host listing tools and Sharehouse Manager (houses, housemates, rent, bills, chores and applicants).",
   "author": {
     "name": "SharehouseHub",
@@ -20,5 +20,6 @@
   ],
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
-  "license": "MIT"
+  "license": "MIT",
+  "privacyPolicyUrl": "https://www.sharehousehub.com.au/privacy_policy"
 }

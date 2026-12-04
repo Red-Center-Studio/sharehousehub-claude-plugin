@@ -19,6 +19,12 @@ Saved searches and alerts, messaging, host listing tools and the Sharehouse Mana
 
 ## Add it to Claude
 
+In Claude Code:
+
+```
+/plugin install sharehousehub --marketplace Red-Center-Studio/claude-plugins
+```
+
 Add the connector URL above as a custom connector, or install this plugin package. The skills in `skills/` (find a safe room, fill my room, manage my sharehouse, split a house bill) give Claude ready-made workflows.
 
 ## Security and privacy
@@ -28,3 +34,8 @@ Sign-in uses OAuth on sharehousehub.com.au. The connector never asks you to past
 ## License
 
 MIT for this plugin package (see `LICENSE`). The connector server and the SharehouseHub platform are proprietary.
+
+## Privacy and terms
+
+- [Privacy policy](https://www.sharehousehub.com.au/privacy_policy)
+- [Terms](https://www.sharehousehub.com.au/terms)
